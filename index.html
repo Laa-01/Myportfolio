@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HOUSEYLA — Frontend Developer & Designer</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+
+  <!-- Your stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+  <!-- ================================
+       NAVIGATION
+  ================================ -->
+  <nav>
+    <a href="#" class="nav-logo">HOU SEYLA<span>.</span></a>
+
+    <ul class="nav-links">
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="nav-cta">Let's Talk</a>
+  </nav>
+
+
+  <!-- ================================
+       HERO SECTION
+  ================================ -->
+  <section class="hero">
+
+    <!-- Left: Text content -->
+    <div class="hero-content">
+      <div class="hero-eyebrow">Frontend Developer & Designer</div>
+
+      <h1 class="hero-title">
+        Crafting <em>digital</em><br>
+        experiences that<br>
+        <em>perform.</em>
+      </h1>
+
+      <p class="hero-desc">
+        Hi, I'm Hou Seyla — I blend thoughtful UI design with clean, responsive
+        development to build websites that feel as good as they look.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="resume.pdf" class="btn-outline" download>Download CV</a>
+      </div>
+
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num">01+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div>
+          <div class="stat-num">05+</div>
+          <div class="stat-label">Projects Done</div>
+        </div>
+        
+      </div>
+    </div>
+
+    <!-- Right: Photo frame -->
+    <div class="hero-visual">
+
+      <!-- Rotated social links on the left edge -->
+      <div class="social-strip">
+        <a href="#">LinkedIn</a>
+      </div>
+
+      <!-- Photo placeholder — replace with <img src="your-photo.jpg"> -->
+      <div class="hero-img-frame">
+        <img src="mypic.png" alt="Photo of Hou Seyla" 
+        style ="width: 100%; height: 100%; object-fit: cover; object-position: center top;" />
+        <div class="corner-tag">Available for work</div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================================
+       PROJECTS SECTION
+  ================================ -->
+  <section id="projects">
+
+    <div class="projects-header">
+      <div>
+        <div class="section-label">Selected Work</div>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">A curated set of things I've built — from client sites to personal experiments.</p>
+      </div>
+
+      <div class="projects-filter">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Design</button>
+        <button class="filter-btn">React</button>
+        <button class="filter-btn">WordPress</button>
+      </div>
+    </div>
+
+    <!-- Clean 3-column card grid -->
+    <div class="projects-grid">
+
+      <!-- PROJECT 1: Inventory System (inv-011) — REAL PROJECT -->
+      <div class="project-card">
+        <div class="project-top">
+          <div class="project-number">01</div>
+          <h3 class="project-title">Inventory Management System</h3>
+          <p class="project-desc">A full inventory system built with Laravel — manage products, categories, brands, suppliers, customers, purchases, and sales. Includes stock tracking and Excel export for reports.</p>
+          <div class="project-tags">
+            <span class="tag accent">Real Project</span>
+            <span class="tag">Laravel</span>
+            <span class="tag">PHP</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Bootstrap</span>
+          </div>
+        </div>
+        <div class="project-img">
+          <div class="project-img-bg bg-inv">
+            <div class="mockup-screen">
+              <div class="mockup-topbar"><span></span><span></span><span></span></div>
+              <div class="mockup-body">
+                <div class="mockup-bar accent w-40"></div>
+                <div class="mockup-row">
+                  <div class="mockup-box"></div>
+                  <div class="mockup-box"></div>
+                  <div class="mockup-box"></div>
+                  <div class="mockup-box"></div>
+                </div>
+                <div class="mockup-bar w-90"></div>
+                <div class="mockup-bar w-70"></div>
+                <div class="mockup-bar w-80"></div>
+                <div class="mockup-bar w-60"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-img-overlay">
+            <div class="overlay-links">
+              <a href="#" class="overlay-btn">GitHub ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 2: Education Website (web_ass_network) — REAL PROJECT -->
+      <div class="project-card">
+        <div class="project-top">
+          <div class="project-number">02</div>
+          <h3 class="project-title">University Website — RULE</h3>
+          <p class="project-desc">A multi-page website for the Royal University of Law and Economics. Includes Home, About, Courses, Blog, and Contact pages with a responsive layout and smooth scroll animations.</p>
+          <div class="project-tags">
+            <span class="tag accent">Real Project</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">PHP</span>
+          </div>
+        </div>
+        <div class="project-img">
+          <div class="project-img-bg bg-edu" style="background-image: url('project-imgs/edu-bg.jpg'); background-size: cover; background-position: center;">
+            <div class="edu-overlay-tint"></div>
+            <div class="mockup-screen" style="position:relative; z-index:1;">
+              <div class="mockup-topbar"><span></span><span></span><span></span></div>
+              <div class="mockup-body">
+                <div class="mockup-bar accent w-60"></div>
+                <div class="mockup-bar w-85"></div>
+                <div class="mockup-bar w-50"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-img-overlay">
+            <div class="overlay-links">
+              <a href="#" class="overlay-btn">GitHub ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="project-card">
+        <div class="project-top">
+          <div class="project-number">03</div>
+          <h3 class="project-title">Portfolio Template</h3>
+          <p class="project-desc">A minimal, high-performance portfolio template built from scratch with zero dependencies.</p>
+          <div class="project-tags">
+            <span class="tag">HTML/CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </div>
+        <div class="project-img">
+          <div class="project-img-bg bg-3">
+            <div class="mockup-screen">
+              <div class="mockup-topbar"><span></span><span></span><span></span></div>
+              <div class="mockup-body">
+                <div class="mockup-bar accent w-30"></div>
+                <div class="mockup-bar w-70"></div>
+                <div class="mockup-bar w-50"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-img-overlay">
+            <div class="overlay-links">
+              <a href="#" class="overlay-btn">Live ↗</a>
+              <a href="#" class="overlay-btn outline">GitHub ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 4 -->
+      <div class="project-card">
+        <div class="project-top">
+          <div class="project-number">04</div>
+          <h3 class="project-title">SaaS Landing Page</h3>
+          <p class="project-desc">Conversion-focused landing page for a SaaS product with A/B tested hero sections and micro-interactions.</p>
+          <div class="project-tags">
+            <span class="tag">React</span>
+            <span class="tag">Figma</span>
+          </div>
+        </div>
+        <div class="project-img">
+          <div class="project-img-bg bg-4">
+            <div class="mockup-screen">
+              <div class="mockup-topbar"><span></span><span></span><span></span></div>
+              <div class="mockup-body">
+                <div class="mockup-bar accent w-60"></div>
+                <div class="mockup-bar w-85"></div>
+                <div class="mockup-bar w-50"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-img-overlay">
+            <div class="overlay-links">
+              <a href="#" class="overlay-btn">Live ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================================
+       SKILLS SECTION
+  ================================ -->
+  <section id="skills">
+    <div class="section-label">What I Work With</div>
+    <h2 class="section-title">Skills</h2>
+    <p class="section-subtitle">Tools and technologies I reach for on every project.</p>
+
+    <div class="skills-grid">
+
+      <div class="skill-group">
+        <div class="skill-group-title">Core</div>
+        <div class="skill-item"><span>HTML5</span><div class="skill-bar"><div class="skill-bar-fill" style="width:95%"></div></div></div>
+        <div class="skill-item"><span>CSS3</span><div class="skill-bar"><div class="skill-bar-fill" style="width:90%"></div></div></div>
+        <div class="skill-item"><span>JavaScript</span><div class="skill-bar"><div class="skill-bar-fill" style="width:80%"></div></div></div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-group-title">Backend</div>
+        <div class="skill-item"><span>Laravel</span><div class="skill-bar"><div class="skill-bar-fill" style="width:75%"></div></div></div>
+        <div class="skill-item"><span>PHP</span><div class="skill-bar"><div class="skill-bar-fill" style="width:70%"></div></div></div>
+        <div class="skill-item"><span>MySQL</span><div class="skill-bar"><div class="skill-bar-fill" style="width:70%"></div></div></div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-group-title">Design</div>
+        <div class="skill-item"><span>Figma</span><div class="skill-bar"><div class="skill-bar-fill" style="width:85%"></div></div></div>
+        <div class="skill-item"><span>Photoshop</span><div class="skill-bar"><div class="skill-bar-fill" style="width:70%"></div></div></div>
+        <div class="skill-item"><span>Illustrator</span><div class="skill-bar"><div class="skill-bar-fill" style="width:65%"></div></div></div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-group-title">Tools</div>
+        <div class="skill-item"><span>GitHub</span><div class="skill-bar"><div class="skill-bar-fill" style="width:80%"></div></div></div>
+        <div class="skill-item"><span>Netlify</span><div class="skill-bar"><div class="skill-bar-fill" style="width:75%"></div></div></div>
+        <div class="skill-item"><span>GSAP</span><div class="skill-bar"><div class="skill-bar-fill" style="width:60%"></div></div></div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================================
+       ABOUT SECTION
+  ================================ -->
+  <section id="about">
+    <div class="about-grid">
+
+      <!-- Left: Photo + stat box -->
+      <div class="about-img-wrap">
+        <div class="about-img-box">
+  <img src="project-imgs/about-me.png" alt="Hou Seyla" style="width:100%; height:100%; object-fit:cover; object-position:center top;" />
+</div>
+        <!-- Overlapping stat box -->
+        <div class="about-accent-box">
+          <span class="num">04+</span>
+          <span class="label">Projects</span>
+        </div>
+      </div>
+
+      <!-- Right: Text -->
+      <div class="about-text">
+        <div class="section-label">Who I Am</div>
+        <h2 class="section-title">About Me</h2>
+        <p>I'm a frontend developer and UI designer based in Phnom penh, focused on building <strong>clean, intuitive digital products</strong> that put user experience first.</p>
+        <p>I care deeply about the details — the spacing, the transitions, the way a button feels when you click it. Every project I take on gets the same level of attention whether it's a landing page or a full dashboard.</p>
+
+        <ul class="approach-list">
+          <li class="approach-item">
+            <span class="approach-num">01</span>
+            <span>Understand users & goals before touching any code</span>
+          </li>
+          <li class="approach-item">
+            <span class="approach-num">02</span>
+            <span>Design with purpose — clean layouts, strong hierarchy</span>
+          </li>
+          <li class="approach-item">
+            <span class="approach-num">03</span>
+            <span>Build for performance, accessibility, and responsiveness</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================================
+       CONTACT SECTION
+  ================================ -->
+  <section id="contact">
+    <div class="section-label">Get In Touch</div>
+    <h2 class="section-title">Let's Work Together</h2>
+    <p class="section-subtitle">Have a project in mind or just want to chat? I'd love to hear from you.</p>
+
+    <div class="contact-inner">
+
+      <!-- Left: Contact form -->
+      <div class="contact-form">
+        <div class="form-group">
+          <label class="form-label">Your Name</label>
+          <input type="text" class="form-input" placeholder="your name" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-input" placeholder="youremail@example.com" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Message</label>
+          <textarea class="form-textarea" placeholder="Tell me about your project..."></textarea>
+        </div>
+        <button class="btn-primary" style="align-self:flex-start; border:none; cursor:pointer;">Send Message</button>
+      </div>
+
+      <!-- Right: Contact info -->
+      <div class="contact-info">
+        <div class="contact-item">
+          <span class="contact-item-label">Email</span>
+          <a href="mailto:vanshika@email.com" class="contact-item-value">Hseyla737@email.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-label">Telegram</span>
+          <a href="#" class="contact-item-value">@hseylaa</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-label">GitHub</span>
+          <a href="#" class="contact-item-value">https://github.com/Laa-01</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-item-label">Availability</span>
+          <span class="contact-item-value" style="color:var(--accent)">✦ Open to freelance & full-time</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================================
+       FOOTER
+  ================================ -->
+  <footer>
+    <span>© 2026 Hseylaa — All rights reserved</span>
+    <span style="color:var(--accent); font-family:'Playfair Display',serif; font-style:italic">vm.</span>
+    <span>Designed & built by Seylaa</span>
+  </footer>
+
+
+  <!-- Your JavaScript — loaded at the end so HTML is ready first -->
+  <script src="script.js"></script>
+
+</body>
+</html>
